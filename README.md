@@ -127,35 +127,35 @@ ORDER BY count DESC;
 
 #### Створення та редагування запису
 
-![Форма створення запису](docs/screenshots/screen1.png)
+![Форма створення запису](docs/screen1.png)
 
 #### Список записів і фільтри
 
-![Список записів](docs/screenshots/screen2.png)
+![Список записів](docs/screen2.png)
 
-![Перегляд записів із фільтром](docs/screenshots/screen3.png)
+![Перегляд записів із фільтром](docs/screen3.png)
 
-![Обрані записи](docs/screenshots/screen4.png)
+![Обрані записи](docs/screen4.png)
 
-![Пошук записів](docs/screenshots/screen9.png)
+![Пошук записів](docs/screen9.png)
 
 #### Календар
 
-![Календар із позначками настрою](docs/screenshots/screen5.png)
+![Календар із позначками настрою](docs/screen5.png)
 
 #### Статистика
 
-![Статистика щоденника](docs/screenshots/screen6.png)
+![Статистика щоденника](docs/screen6.png)
 
 #### Керування тегами
 
-![Список тегів](docs/screenshots/screen7.png)
+![Список тегів](docs/screen7.png)
 
-![Теги після додавання](docs/screenshots/screen8.png)
+![Теги після додавання](docs/creen8.png)
 
 #### Перевірка проєкту
 
-![Результат flutter pub get та flutter analyze](docs/screenshots/test.png)
+![Результат flutter pub get та flutter analyze](docs/test.png)
 
 ### Виклики та рішення
 
